@@ -5,6 +5,14 @@
 ## VS Code extensions
 
 <p>
+  <img align="left" src="./assets/mcpxray.png" width="52" height="52" alt="">
+  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/releases">VSIX</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/tree/main/packages/cli">CLI</a><br>
+  See which MCP servers silently eat your context window.
+</p>
+
+<br clear="left">
+
+<p>
   <img align="left" src="./assets/howcode.png" width="52" height="52" alt="">
   <strong><a href="https://github.com/VSForce/howcode">HOWCODE</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode">Install</a><br>
   Check a function’s Git history and callers before deleting it.
@@ -28,4 +36,4 @@
 
 ---
 
-All three extensions are **MIT-licensed**. Report a bug or suggest a feature in [HOWCODE](https://github.com/VSForce/howcode/issues), [DB Navigator](https://github.com/VSForce/vscode-db-navigator/issues), or [Deadwood](https://github.com/VSForce/Deadwood/issues).
+All four extensions are **MIT-licensed**. Report a bug or suggest a feature in [MCPXray](https://github.com/VSForce/mcpxray/issues), [HOWCODE](https://github.com/VSForce/howcode/issues), [DB Navigator](https://github.com/VSForce/vscode-db-navigator/issues), or [Deadwood](https://github.com/VSForce/Deadwood/issues).
