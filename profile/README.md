@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,50:4752C4,100:232428&height=190&section=header&text=VSForce&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=LOCAL-FIRST%20VS%20CODE%20EXTENSIONS%20%26%20DEVTOOLS&descAlignY=62&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,50:4752C4,100:232428&height=190&section=header&text=VSForce&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=LOCAL-FIRST%20VS%20CODE%20EXTENSIONS&descAlignY=62&descSize=16" width="100%" />
 
 <br/>
 
