@@ -6,7 +6,7 @@
 
 <p>
   <img align="left" src="./assets/mcpxray.png" width="52" height="52" alt="">
-  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/releases">VSIX</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/tree/main/packages/cli">CLI</a><br>
+  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray">Install</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/tree/main/packages/cli">CLI</a><br>
   See which MCP servers silently eat your context window.
 </p>
 
