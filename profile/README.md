@@ -6,32 +6,36 @@
 
 <p>
   <img align="left" src="./assets/mcpxray.png" width="52" height="52" alt="">
-  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray">Install</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/tree/main/packages/cli">CLI</a><br>
-  See which MCP servers silently eat your context window.
+  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray">VS Marketplace</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/mcpxray">Open VSX</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/mcpxray/tree/main/packages/cli">CLI</a><br>
+  See which MCP servers silently eat your context window.<br>
+  <a href="https://open-vsx.org/extension/k1yr5/mcpxray"><img src="https://img.shields.io/open-vsx/dt/k1yr5/mcpxray?style=flat-square&label=Open%20VSX%20downloads" alt="MCPXray Open VSX Downloads"></a>
 </p>
 
 <br clear="left">
 
 <p>
   <img align="left" src="./assets/howcode.png" width="52" height="52" alt="">
-  <strong><a href="https://github.com/VSForce/howcode">HOWCODE</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode">Install</a><br>
-  Check a function’s Git history and callers before deleting it.
+  <strong><a href="https://github.com/VSForce/howcode">HOWCODE</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode">VS Marketplace</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/howcode">Open VSX</a><br>
+  Check a function’s Git history and callers before deleting it.<br>
+  <a href="https://open-vsx.org/extension/k1yr5/howcode"><img src="https://img.shields.io/open-vsx/dt/k1yr5/howcode?style=flat-square&label=Open%20VSX%20downloads" alt="HOWCODE Open VSX Downloads"></a>
 </p>
 
 <br clear="left">
 
 <p>
   <img align="left" src="./assets/db-navigator.png" width="52" height="52" alt="">
-  <strong><a href="https://github.com/VSForce/vscode-db-navigator">DB Navigator</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator">Install</a><br>
-  Explore tables and query MySQL, PostgreSQL, or SQLite.
+  <strong><a href="https://github.com/VSForce/vscode-db-navigator">DB Navigator</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator">VS Marketplace</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/db-navigator">Open VSX</a><br>
+  Explore tables and query MySQL, PostgreSQL, or SQLite.<br>
+  <a href="https://open-vsx.org/extension/k1yr5/db-navigator"><img src="https://img.shields.io/open-vsx/dt/k1yr5/db-navigator?style=flat-square&label=Open%20VSX%20downloads" alt="DB Navigator Open VSX Downloads"></a>
 </p>
 
 <br clear="left">
 
 <p>
   <img align="left" src="./assets/deadwood.png" width="52" height="52" alt="">
-  <strong><a href="https://github.com/VSForce/Deadwood">Deadwood</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.deadwood">Install</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/Deadwood/tree/main/apps/mcp">MCP</a><br>
-  Find unused imports and unreachable files in JS and TS.
+  <strong><a href="https://github.com/VSForce/Deadwood">Deadwood</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.deadwood">VS Marketplace</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/deadwood">Open VSX</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/Deadwood/tree/main/apps/mcp">MCP</a><br>
+  Find unused imports and unreachable files in JS and TS.<br>
+  <a href="https://open-vsx.org/extension/k1yr5/deadwood"><img src="https://img.shields.io/open-vsx/dt/k1yr5/deadwood?style=flat-square&label=Open%20VSX%20downloads" alt="Deadwood Open VSX Downloads"></a>
 </p>
 
 ---
