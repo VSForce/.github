@@ -63,7 +63,7 @@ No heavy external clients. No mandatory accounts. Zero bloat.
 <td align="center" width="33%" valign="top">
 <br/>
 <a href="https://github.com/VSForce/Deadwood">
-<img src="https://raw.githubusercontent.com/VSForce/Deadwood/main/docs/assets/ghost.png" width="56" height="56" alt="Deadwood"/>
+<img src="https://raw.githubusercontent.com/VSForce/Deadwood/main/docs/assets/deadwood.png" width="56" height="56" alt="Deadwood"/>
 </a>
 <br/><br/>
 <b><a href="https://github.com/VSForce/Deadwood">Deadwood</a></b>
