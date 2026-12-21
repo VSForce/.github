@@ -62,16 +62,16 @@ No heavy external clients. No mandatory accounts. Zero bloat.
 
 <td align="center" width="33%" valign="top">
 <br/>
-<a href="https://github.com/VSForce/GhostCode">
-<img src="https://api.iconify.design/lucide/ghost.svg?color=%235865F2" width="56" height="56" alt="GhostCode"/>
+<a href="https://github.com/VSForce/Deadwood">
+<img src="https://api.iconify.design/lucide/trees.svg?color=%235865F2" width="56" height="56" alt="Deadwood"/>
 </a>
 <br/><br/>
-<b><a href="https://github.com/VSForce/GhostCode">GhostCode</a></b>
+<b><a href="https://github.com/VSForce/Deadwood">Deadwood</a></b>
 <br/>
 <sub>Local static analysis for unused imports, declarations &amp; unreachable JS/TS files.</sub>
 <br/><br/>
-<a href="https://github.com/VSForce/GhostCode">
-<img src="https://img.shields.io/badge/CLI-TypeScript-232428?style=flat-square" />
+<a href="https://github.com/VSForce/Deadwood/releases">
+<img src="https://img.shields.io/badge/VS%20Code%20%2B%20MCP-TypeScript-232428?style=flat-square" />
 </a>
 <br/><br/>
 </td>
