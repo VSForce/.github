@@ -46,3 +46,5 @@
 ---
 
 All four extensions are **MIT-licensed**. Report a bug or suggest a feature in [MCPXray](https://github.com/VSForce/mcpxray/issues), [HOWCODE](https://github.com/VSForce/howcode/issues), [DB Navigator](https://github.com/VSForce/vscode-db-navigator/issues), or [Deadwood](https://github.com/VSForce/Deadwood/issues).
+
+Maintained by [@k1yr5](https://github.com/k1yr5) and [@Burak-ML](https://github.com/Burak-ML).
